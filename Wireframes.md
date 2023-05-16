@@ -61,13 +61,13 @@
 ***
 
 ## Tickets
+![IMG-0057](https://github.com/willmchristensen/Mu/assets/88559384/55d0bdc9-db0f-4b0d-adaf-af2f43fa95e7)
 
-![singleEvent](https://github.com/willmchristensen/Mu/assets/88559384/d58901d6-d2ad-46eb-ac1a-d11f6d4c31ac)
 
 ## Payment
-![rapayment](https://github.com/willmchristensen/Mu/assets/88559384/45211962-c16b-4862-94e8-fa4181299742)
+![IMG-0056](https://github.com/willmchristensen/Mu/assets/88559384/c7731c51-b863-4b64-bbd2-89e7d8353722)
 
 ***
 
 ## Footer
-![rafooter](https://github.com/willmchristensen/Mu/assets/88559384/68166040-1fd1-4b59-b862-fbf3cf590b47)
+![IMG-0054](https://github.com/willmchristensen/Mu/assets/88559384/460dbc8b-61d6-49b5-849a-f9e08e5b042e)
