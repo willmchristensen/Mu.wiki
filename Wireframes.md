@@ -48,7 +48,7 @@
 ***
 
 ## Music
-![ramusic](https://github.com/willmchristensen/Mu/assets/88559384/e5f07a0d-adbf-4803-a870-8011c784982b)
+![IMG-0055](https://github.com/willmchristensen/Mu/assets/88559384/bff74d76-7890-4b89-bcc9-5879a91d9c2d)
 
 ***
 
