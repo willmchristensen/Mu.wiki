@@ -38,12 +38,13 @@
 ***
 
 ## Single Events
-![singleEvent](https://github.com/willmchristensen/Mu/assets/88559384/b6e4d970-83fa-4534-a353-9b1267559cd1)
-![singleEvent2](https://github.com/willmchristensen/Mu/assets/88559384/43e8c5c1-4796-4d29-8988-deef1e934bd2)
-![singleEvent3](https://github.com/willmchristensen/Mu/assets/88559384/2b51e0e9-33bc-4713-8a74-9570ea312eaa)
-![singleEvent4](https://github.com/willmchristensen/Mu/assets/88559384/5fc5aaaf-eac8-45bf-87d3-e3c2fe7de8a5)
-![singleEvent5](https://github.com/willmchristensen/Mu/assets/88559384/0f5a1eff-32d4-413c-8e58-12b69cfa3020)
-![singleEvent6](https://github.com/willmchristensen/Mu/assets/88559384/55fcf1a3-6939-4d17-b04f-f85897d965fa)
+![IMG-0057](https://github.com/willmchristensen/Mu/assets/88559384/b4d6bc7b-1dd9-47e5-b024-6b9221550a22)
+![IMG-0058](https://github.com/willmchristensen/Mu/assets/88559384/633be1f5-cb02-45b0-8adb-ec0ea58ea576)
+![IMG-0059](https://github.com/willmchristensen/Mu/assets/88559384/6723fd52-7ddd-46fa-9fc7-18724a27c2e9)
+![IMG-0060](https://github.com/willmchristensen/Mu/assets/88559384/33883205-4479-4409-acdd-d5c547cb2164)
+![IMG-0061](https://github.com/willmchristensen/Mu/assets/88559384/73c3c6d6-7e49-4fff-92cf-49f974e464ef)
+
+
 ***
 
 ## Music
