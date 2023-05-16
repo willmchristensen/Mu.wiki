@@ -55,8 +55,8 @@
 
 
 ***
+![IMG-0053](https://github.com/willmchristensen/Mu/assets/88559384/b0d9901b-fe6c-4323-b9b7-9a0c515297b9)
 
-![ra10](https://github.com/willmchristensen/Mu/assets/88559384/894b971d-4e5d-4650-b71c-249d52339a86)
 
 ***
 
