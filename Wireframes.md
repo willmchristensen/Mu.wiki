@@ -26,3 +26,11 @@
 
 ## Events
 ![IMG-0050](https://github.com/willmchristensen/Capstone/assets/88559384/da66af64-bff7-4497-b725-83d5061d2d12)
+
+## Music
+![ramusic](https://github.com/willmchristensen/Mu/assets/88559384/e5f07a0d-adbf-4803-a870-8011c784982b)
+![ra9](https://github.com/willmchristensen/Mu/assets/88559384/e4022855-b755-46a3-a8b4-e72f998a9e2e)
+![ra10](https://github.com/willmchristensen/Mu/assets/88559384/894b971d-4e5d-4650-b71c-249d52339a86)
+
+## Footer
+![rafooter](https://github.com/willmchristensen/Mu/assets/88559384/68166040-1fd1-4b59-b862-fbf3cf590b47)
